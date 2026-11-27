@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Викторина: БССР в годы Второй мировой и Великой Отечественной войн</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card__header">
+      <h1>История Беларуси. 9 класс</h1>
+      <p class="subtitle">§§ 11—13. БССР в годы Второй мировой и Великой Отечественной войн</p>
+    </header>
+
+    <section id="quiz">
+      <div class="progress">
+        <span id="counter">Вопрос 1 из 20</span>
+        <span id="score">Верных ответов: 0</span>
+      </div>
+      <div class="bar"><div class="bar__fill" id="bar"></div></div>
+
+      <p class="topic" id="topic"></p>
+      <h2 class="question" id="question"></h2>
+      <div class="answers" id="answers"></div>
+      <p class="comment" id="comment"></p>
+
+      <button class="btn" id="next" hidden>Далее</button>
+    </section>
+
+    <section id="result" hidden>
+      <h2>Викторина завершена</h2>
+      <p class="result__score" id="resultScore"></p>
+      <p class="result__text" id="resultText"></p>
+      <button class="btn" id="restart">Пройти ещё раз</button>
+    </section>
+
+    <footer class="card__footer">Учебное пособие: «История Беларуси», 9 класс, §§ 11—13</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
